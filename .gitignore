@@ -47640,10 +47640,3 @@ backend/data/app.db
 .env
 backend/.env
 frontend/.env
-
-# Python
-__pycache__/
-*.pyc
-venv/
-s
-.env
